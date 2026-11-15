@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-08T08:48:16.290710Z",
+  "updated": "2026-11-15T09:01:45.303148Z",
   "root_category": "Orkney Islands",
-  "total_categories": 77,
+  "total_categories": 63,
   "max_depth": 10,
   "categories": [
     {
@@ -12,12 +12,12 @@
     {
       "name": "Archaeology of the Orkney Islands",
       "level": 1,
-      "files": 440
+      "files": 28
     },
     {
       "name": "Archaeological sites in the Orkney Islands",
       "level": 2,
-      "files": 434
+      "files": 22
     },
     {
       "name": "Banks Chambered Tomb",
@@ -142,81 +142,11 @@
     {
       "name": "Skara Brae",
       "level": 3,
-      "files": 387
+      "files": 0
     },
     {
       "name": "Standing stones in the Orkney Islands",
       "level": 3,
-      "files": 25
-    },
-    {
-      "name": "Barnhouse Stone",
-      "level": 4,
-      "files": 10
-    },
-    {
-      "name": "Clouduhall standing stone",
-      "level": 4,
-      "files": 2
-    },
-    {
-      "name": "Comet Stone",
-      "level": 4,
-      "files": 7
-    },
-    {
-      "name": "Deepdale Stone",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Langstane",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Mor Stein",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Odin Stone",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Sorquoy standing stone",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Stan Stane",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Stanerandy standing stones",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Stembister standing stone",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Stone of Setter",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Wheebin standing stone",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Yetnasteen",
-      "level": 4,
       "files": 0
     },
     {
