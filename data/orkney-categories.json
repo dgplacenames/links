@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T10:07:12.873779Z",
+  "updated": "2026-12-13T15:46:52.748490Z",
   "root_category": "Orkney Islands",
-  "total_categories": 69,
+  "total_categories": 63,
   "max_depth": 10,
   "categories": [
     {
@@ -12,12 +12,12 @@
     {
       "name": "Archaeology of the Orkney Islands",
       "level": 1,
-      "files": 103
+      "files": 28
     },
     {
       "name": "Archaeological sites in the Orkney Islands",
       "level": 2,
-      "files": 97
+      "files": 22
     },
     {
       "name": "Banks Chambered Tomb",
@@ -47,56 +47,26 @@
     {
       "name": "Cuween Hill Chambered Cairn",
       "level": 3,
-      "files": 15
+      "files": 0
     },
     {
       "name": "Dwarfie Stane",
       "level": 3,
-      "files": 39
+      "files": 0
     },
     {
       "name": "Earl's Bu",
       "level": 3,
-      "files": 3
+      "files": 0
     },
     {
       "name": "Grain Earth House",
       "level": 3,
-      "files": 17
+      "files": 0
     },
     {
       "name": "Heart of Neolithic Orkney",
       "level": 3,
-      "files": 1
-    },
-    {
-      "name": "Glow in the ArchaeoDark",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Maeshowe",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Ness of Brodgar",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Ring of Brodgar",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Skara Brae",
-      "level": 4,
-      "files": 0
-    },
-    {
-      "name": "Standing Stones of Stenness",
-      "level": 4,
       "files": 0
     },
     {
