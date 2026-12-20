@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T15:46:52.748490Z",
+  "updated": "2026-12-20T07:48:51.562270Z",
   "root_category": "Orkney Islands",
-  "total_categories": 63,
+  "total_categories": 64,
   "max_depth": 10,
   "categories": [
     {
@@ -146,6 +146,11 @@
     },
     {
       "name": "Standing stones in the Orkney Islands",
+      "level": 3,
+      "files": 0
+    },
+    {
+      "name": "Stone circles in the Orkney Islands",
       "level": 3,
       "files": 0
     },
